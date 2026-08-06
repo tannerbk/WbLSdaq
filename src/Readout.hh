@@ -432,6 +432,7 @@ void *readout(void *_data){
             }
             
             //Temperature check
+	    /*
             clock_gettime(CLOCK_MONOTONIC,&cur_time);
             if (cur_time.tv_sec-last_temp_time.tv_sec > temptime) {
                 pthread_mutex_lock(&iomutex);
@@ -459,6 +460,7 @@ void *readout(void *_data){
                 }
                 pthread_mutex_unlock(&iomutex);
             }
+	    */
 
             // check if main thread has instructed to stop
             pthread_mutex_lock(&rdata->mutex);

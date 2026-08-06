@@ -33,8 +33,8 @@ typedef struct {
   uint32_t type;
   uint32_t run_number;
   char outdir[200];
-  uint32_t run_type;
-  uint32_t source_type;
+  int run_type;
+  int source_type;
   float source_x;
   float source_y;
   float source_z;
@@ -44,6 +44,9 @@ typedef struct {
   float laserball_size;
   float laser_wavelength;
   uint64_t first_event_id;
+  uint32_t version_major;
+  uint32_t version_minor;
+  uint32_t version_patch;
 } RunStart;
 
 typedef struct {
